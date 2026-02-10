@@ -76,7 +76,7 @@ input[type="phone"],
 input[type="email"],
 textarea,
 select {
-    width: 90%;
+    width: 40ch;
     padding: 10px;
  border: 1px solid black;
 }
